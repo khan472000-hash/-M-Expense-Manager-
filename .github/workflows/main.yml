@@ -21,16 +21,11 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-       uses: android-actions/setup-android@v4
-      with:
-       packages: 'platform-tools'
+        uses: android-actions/setup-android@v4
+
       - name: Extract Android project
         run: |
-          mkdir project
-          unzip -q talha_expense_manager_android_project_ready.zip -d project
-      - name: Extract Android project
-        run: |
-          mkdir project
+          mkdir -p project
           unzip -q talha_expense_manager_android_project_ready.zip -d project
 
       - name: Build APK
@@ -45,3 +40,4 @@ jobs:
         with:
           name: Talha-Expense-Manager-APK
           path: project/TalhaExpenseManagerAndroid_fixed/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
