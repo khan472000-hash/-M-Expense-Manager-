@@ -1,2 +1,2 @@
-# -M-Expense-Manager-
+# -eM-Expense-Manager-
 Manage your expenses wisely
