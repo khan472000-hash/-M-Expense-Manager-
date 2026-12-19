@@ -33,5 +33,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Talha-Expense-Manager-APK
+          name: eM-Expense-Manager-APK
           path: project/**/app/build/outputs/apk/debug/*.apk
